@@ -1,0 +1,56 @@
+{
+  "101": {
+    "name": "Elegant Diamond Ring",
+    "price": "₹29,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw28f8aee7/images/hi-res/743115FBXAA04_1.jpg?sw=640&sh=640",
+    "description": "A beautifully crafted diamond ring with a premium finish."
+  },
+  "102": {
+    "name": "Gold Chain Necklace",
+    "price": "₹45,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw477bb4a4/images/hi-res/5106012KAAAA00_1.jpg?sw=640&sh=640",
+    "description": "Luxurious 22k gold chain necklace with intricate design."
+  },
+  "103": {
+    "name": "Pearl Earrings Set",
+    "price": "₹12,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw82b2badc/images/hi-res/51D3C31UJABA37_2.jpg?sw=480&sh=480",
+    "description": "Classic pearl earrings with sterling silver finish."
+  },
+  "104": {
+    "name": "Ruby Pendant",
+    "price": "₹34,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw29ab316f/images/hi-res/501095PALAAA18_2.jpg?sw=480&sh=480",
+    "description": "Stunning ruby pendant with elegant gold setting."
+  },
+  "105": {
+    "name": "Platinum Wedding Band",
+    "price": "₹55,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dwb3ac2903/images/hi-res/512758VOR1A08_2.jpg?sw=480&sh=480",
+    "description": "Premium platinum wedding band with timeless design."
+  },
+  "106": {
+    "name": "Emerald Bracelet",
+    "price": "₹38,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dwf70de022/images/hi-res/51W1D1VKB1A88_2.jpg?sw=480&sh=480",
+    "description": "Exquisite emerald bracelet with delicate craftsmanship."
+  },
+  "107": {
+    "name": "Silver Anklet",
+    "price": "₹8,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw1b95dcd6/images/hi-res/A1R2P3LKLCAB00_2.jpg?sw=480&sh=480",
+    "description": "Traditional silver anklet with modern styling."
+  },
+  "108": {
+    "name": "Sapphire Ring",
+    "price": "₹42,999",
+    "image": "https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw8c821ee3/images/ZOYA/hi-res/ZLKA17FAHAA34_2.jpg?sw=480&sh=480",
+    "description": "Blue sapphire ring with brilliant cut diamonds."
+  },
+  "109": {
+    "name": "Gold Bangles Set",
+    "price": "₹52,999",
+    "image": "https://placehold.co/600x600/FFD700/333333?text=Gold+Bangles",
+    "description": "Set of 4 traditional gold bangles with intr"
+  }
+  }

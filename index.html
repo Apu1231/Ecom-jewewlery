@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AurumCraft — Header</title>
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Swiper css -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <header class="site-header" role="banner">
+    <div class="nav-inner">
+      <a href="#" class="logo" id="mainLogo">AurumCraft</a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <ul class="nav-list" role="menubar">
+          <li class="nav-item" role="none">
+            <button class="dropdown-toggle" role="menuitem" aria-expanded="false">Watch Jewellery</button>
+            <ul class="dropdown-menu" role="menu" aria-label="Watch Jewellery">
+              <li role="none"><a role="menuitem" href="#">Classic Watches</a></li>
+              <li role="none"><a role="menuitem" href="#">Designer Watches</a></li>
+              <li role="none"><a role="menuitem" href="#">Luxury</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item" role="none">
+            <button class="dropdown-toggle" role="menuitem" aria-expanded="false">Rings</button>
+            <ul class="dropdown-menu" role="menu" aria-label="Rings">
+              <li role="none"><a role="menuitem" href="#">Wedding Rings</a></li>
+              <li role="none"><a role="menuitem" href="#">Cocktail Rings</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item" role="none">
+            <button class="dropdown-toggle" role="menuitem" aria-expanded="false">Earrings</button>
+            <ul class="dropdown-menu" role="menu" aria-label="Earrings">
+              <li role="none"><a role="menuitem" href="#">Studs</a></li>
+              <li role="none"><a role="menuitem" href="#">Hoops</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item" role="none">
+            <button class="dropdown-toggle" role="menuitem" aria-expanded="false">Pendants</button>
+            <ul class="dropdown-menu" role="menu" aria-label="Pendants">
+              <li role="none"><a role="menuitem" href="#">Gold Pendants</a></li>
+              <li role="none"><a role="menuitem" href="#">Diamond Pendants</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item" role="none">
+            <button class="dropdown-toggle" role="menuitem" aria-expanded="false">Gifts</button>
+            <ul class="dropdown-menu" role="menu" aria-label="Gifts">
+              <li role="none"><a role="menuitem" href="#">For Her</a></li>
+              <li role="none"><a role="menuitem" href="#">For Him</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right: Search + icons + hamburger -->
+      <div class="nav-controls">
+        <!-- Desktop/tablet search box (hidden on mobile) -->
+        <div class="search-desktop">
+          <input type="search" class="search-input" placeholder="Search for Jewellery" aria-label="Search">
+          <button class="search-btn" aria-label="Search"><i class="ri-search-line"></i></button>
+        </div>
+
+        <!-- icons -->
+        <a class="icon-link" href="#/wishlist" aria-label="Wishlist"><i class="ri-heart-line"></i></a>
+        <a class="icon-link" href="#/cart" aria-label="Cart"><i class="ri-shopping-cart-line"></i></a>
+        <a class="icon-link" href="#/account" aria-label="Account"><i class="ri-user-line"></i></a>
+
+        <!-- mobile-only search icon -->
+        <button class="icon-btn search-toggle" aria-label="Open search" aria-expanded="false">
+          <i class="ri-search-line"></i>
+        </button>
+
+        <!-- hamburger (mobile only) -->
+        <button class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Search (visible when toggled on mobile) -->
+    <div class="mobile-search-wrap" aria-hidden="true">
+      <input type="search" class="mobile-search-input" placeholder="Search for Jewellery" aria-label="Mobile search">
+    </div>
+
+    <!-- Mobile menu (slide-down) -->
+    <div class="mobile-menu" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li class="mobile-item">
+          <button class="mobile-toggle">Watch Jewellery <span class="caret">▾</span></button>
+          <ul class="mobile-submenu">
+            <li><a class="mobile-sub-link" href="#/home">Classic Watches</a></li>
+            <li><a class="mobile-sub-link" href="#/home">Designer Watches</a></li>
+            <li><a class="mobile-sub-link" href="#/home">Luxury</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-item">
+          <button class="mobile-toggle">Rings <span class="caret">▾</span></button>
+          <ul class="mobile-submenu">
+            <li><a class="mobile-sub-link" href="#/home">Wedding Rings</a></li>
+            <li><a class="mobile-sub-link" href="#/home">Cocktail Rings</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-item">
+          <button class="mobile-toggle">Earrings <span class="caret">▾</span></button>
+          <ul class="mobile-submenu">
+            <li><a class="mobile-sub-link" href="#/home">Studs</a></li>
+            <li><a class="mobile-sub-link" href="#/home">Hoops</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-item">
+          <button class="mobile-toggle">Pendants <span class="caret">▾</span></button>
+          <ul class="mobile-submenu">
+            <li><a class="mobile-sub-link" href="#/home">Gold Pendants</a></li>
+            <li><a class="mobile-sub-link" href="#/home">Diamond Pendants</a></li>
+          </ul>
+        </li>
+
+        <li class="mobile-item">
+          <button class="mobile-toggle">Gifts <span class="caret">▾</span></button>
+          <ul class="mobile-submenu">
+            <li><a class="mobile-sub-link" href="#/home">For Her</a></li>
+            <li><a class="mobile-sub-link" href="#/home">For Him</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- === Home === -->
+  <section id="main">
+    <div class="main">
+      <div class="main__container">
+      
+      </div>
+    </div>
+  </section>
+
+  <!-- === card === -->
+  <section class="products" id="products">
+
+    <div class="product-card">
+      <a href="product-details.html?id=101">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw28f8aee7/images/hi-res/743115FBXAA04_1.jpg?sw=640&sh=640"
+          alt="product iamge">
+        <h3>Elegant Diamond Ring</h3>
+        <p class="price">₹24,999</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=102">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw477bb4a4/images/hi-res/5106012KAAAA00_1.jpg?sw=640&sh=640"
+          alt="product iamge">
+        <h3>Gold Chain Necklace</h3>
+        <p class="price">₹45,499</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw82b2badc/images/hi-res/51D3C31UJABA37_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Pearl Earrings Set</h3>
+        <p class="price">₹34,599</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw29ab316f/images/hi-res/501095PALAAA18_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Ruby Pendant</h3>
+        <p class="price">₹39,599</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dwb3ac2903/images/hi-res/512758VOR1A08_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Platinum Wedding Band</h3>
+        <p class="price">₹55,599</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dwf70de022/images/hi-res/51W1D1VKB1A88_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Emerald Bracelet</h3>
+        <p class="price">₹38,599</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw1b95dcd6/images/hi-res/A1R2P3LKLCAB00_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Silver Anklet</h3>
+        <p class="price">₹8,599</p>
+      </a>
+    </div>
+
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw8c821ee3/images/ZOYA/hi-res/ZLKA17FAHAA34_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Sapphire Ring</h3>
+        <p class="price">₹42,999</p>
+      </a>
+    </div>
+    <div class="product-card">
+      <a href="product-details.html?id=103">
+        <img
+          src="https://www.tanishq.co.in/dw/image/v2/BKCK_PRD/on/demandware.static/-/Sites-Tanishq-product-catalog/default/dw616655e5/images/hi-res/51T051VGX2A00_2.jpg?sw=480&sh=480"
+          alt="product iamge">
+        <h3>Gold Bangles Set</h3>
+        <p class="price">₹52,999</p>
+      </a>
+    </div>
+
+  </section>
+
+  <!--=== Offer swiper ===-->
+  <section id="swiper">
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <!-- Slides -->
+        <div class="swiper-slide"><a href="#"><img src="https://kinclimg7.bluestone.com/static/hp/d/dhome_pagev1.jpg"
+              alt="image"></a></div>
+
+        <div class="swiper-slide"><a href="#"><img src="https://kinclimg6.bluestone.com/static/hp/d/dhome_pagev2.jpg"
+              alt="image"></a></div>
+
+        <div class="swiper-slide"><a href="#"><img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bgu_v1.jpg"
+              alt="image"></a></div>
+        ...
+      </div>
+     
+      <div class="swiper-pagination"></div>
+
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+
+    </div>
+  </section>
+
+  <!--=== Design led jweleery ===-->
+
+  <section id="led">
+    <div class="led__jewellery">
+      <a href="#" class="led-jewellery-card">
+        <div class="led__model">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/dl-3.png" alt="">
+        </div>
+        <div class="led-jewl">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/dl-p1.png" alt="">
+          <h3>Shoulder Duster</h3>
+        </div>
+      </a>
+
+      <a href="#" class="led-jewellery-card">
+        <div class="led__model">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/dl-1.png" alt="">
+        </div>
+        <div class="led-jewl">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/dl-p2.png" alt="">
+          <h3>Watch Jewellery</h3>
+        </div>
+      </a>
+      <a href="#" class="led-jewellery-card">
+        <div class="led__model">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/dl-2.png" alt="">
+        </div>
+        <div class="led-jewl">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/dl-p3.png" alt="">
+          <h3>Y Neckless</h3>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+
+  <!--=== Products video ===-->
+  <section id="products-video" class="products-video">
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/1_v0.mp4/1_v0.mp4" autoplay muted loop></video>
+      <h1>#OOTD</h1>
+    </div>
+
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/2_v0.mp4/2_v0.mp4" autoplay muted loop></video>
+      <h1>#StyleInspo</h1>
+    </div>
+
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/3_v0.mp4/3_v0.mp4" autoplay muted loop></video>
+      <h1>#StackItUp</h1>
+    </div>
+
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/4_v0.mp4/4_v0.mp4" autoplay muted loop></video>
+      <h1>#MakeBoldMoves</h1>
+    </div>
+
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/6_v0.mp4/6_v0.mp4" autoplay muted loop></video>
+      <h1>#ArmCandy</h1>
+    </div>
+
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/7_v0.mp4/7_v0.mp4" autoplay muted loop></video>
+      <h1>#WhatIwore</h1>
+    </div>
+
+    <div class="products__video">
+      <video src="https://kinvid1.bluestone.com/output/mp4/8_v0.mp4/8_v0.mp4" autoplay muted loop></video>
+      <h1>#FestiveGlam</h1>
+    </div>
+  </section>
+
+  <!--=== Customer testimonial section ===-->
+  <section class="carousel">
+    <!-- Carousel card 1 -->
+    <div class="carousel__content">
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm1.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Aarav Mehta</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          Great experience! The quality exceeded my expectations and the service was
+          super smooth
+        </p>
+      </article>
+
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm3.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Riya Kapoor</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          I absolutely loved the attention to detail. Would definitely recommend it to
+          others!
+        </p>
+      </article>
+
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm4.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Milar Xans</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          Fast delivery, premium feel, and amazing customer support. Totally worth it.
+        </p>
+      </article>
+
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm5.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Ananya Sharma</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          Beautifully designed and exactly as shown. I’m really happy with my
+          purchase.
+        </p>
+      </article>
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm6.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Ishita Verma</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          The product feels luxurious and elegant. Loved the overall experience!
+        </p>
+      </article>
+    </div>
+
+
+    <!-- Carousel card 2 -->
+    <div class="carousel__content carousel__reverse">
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm1.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Aarav Mehta</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          Great experience! The quality exceeded my expectations and the service was
+          super smooth
+        </p>
+      </article>
+
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm3.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Riya Kapoor</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          I absolutely loved the attention to detail. Would definitely recommend it to
+          others!
+        </p>
+      </article>
+
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm4.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Milar Xans</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          Fast delivery, premium feel, and amazing customer support. Totally worth it.
+        </p>
+      </article>
+
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm5.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Ananya Sharma</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          Beautifully designed and exactly as shown. I’m really happy with my
+          purchase.
+        </p>
+      </article>
+
+      <article class="carousel__card">
+        <div class="carousel__image">
+          <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/bm6.png" alt="iamge" class="carousel__img">
+        </div>
+
+        <h3 class="carousel__name">Ishita Verma</h3>
+        <div class="carousel__rating">
+          <div class="carousel__stars">
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+            <i class="ri-star-fill"></i>
+          </div>
+          <h3 class="carousel__number">5.0</h3>
+        </div>
+        <p>
+          The product feels luxurious and elegant. Loved the overall experience!
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Editorial -->
+  <section id="editorial">
+    <h1 class="heading">Editorial</h1>
+    <div class="editorial__container">
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e1_v2.jpg" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e19_v2.jpg" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e2.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e3.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e11.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e5.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e6.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e12.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e7.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e8_v2.jpg" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e9.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e10.v1.jpg" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e16.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e18.png" alt="image">
+      </a>
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e21.png" alt="image">
+      </a>
+
+      <a href="#" class="editorial__card">
+        <img src="https://kinclimg5.bluestone.com/f_webp/static/hp/d/e17_v2.jpg" alt="image">
+      </a>
+
+    </div>
+  </section>
+  <!-- Promise section -->
+
+  <section id="promise">
+    <div class="promise__container">
+      <!-- Left Content -->
+      <div class="promise__content">
+        <div class="promise__header">
+          <span class="promise__badge">Our Commitment</span>
+          <h2 class="promise__heading">We Promise</h2>
+          <p class="promise__subtitle">Your trust, our treasure. Quality and authenticity in every piece.</p>
+        </div>
+
+        <div class="promise__features">
+          <div class="promise__feature">
+            <div class="promise__icon">
+              <i class="ri-verified-badge-line"></i>
+            </div>
+            <div class="promise__feature-content">
+              <h3>Certified Authenticity</h3>
+              <p>Every piece comes with a certificate of authenticity and quality guarantee.</p>
+            </div>
+          </div>
+
+          <div class="promise__feature">
+            <div class="promise__icon">
+              <i class="ri-shield-check-line"></i>
+            </div>
+            <div class="promise__feature-content">
+              <h3>Lifetime Warranty</h3>
+              <p>Free maintenance and repair services for all our jewelry pieces.</p>
+            </div>
+          </div>
+
+          <div class="promise__feature">
+            <div class="promise__icon">
+              <i class="ri-arrow-go-back-line"></i>
+            </div>
+            <div class="promise__feature-content">
+              <h3>30-Day Returns</h3>
+              <p>Not satisfied? Return within 30 days for a full refund, no questions asked.</p>
+            </div>
+          </div>
+
+          <div class="promise__feature">
+            <div class="promise__icon">
+              <i class="ri-customer-service-2-line"></i>
+            </div>
+            <div class="promise__feature-content">
+              <h3>24/7 Support</h3>
+              <p>Our expert team is always here to help with your jewelry needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="promise__img-wrapper">
+        <div class="promise__img-decoration"></div>
+        <img class="promise__img" src="./img/promise.png" alt="Our promise of quality jewelry">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Store location  -->
+
+  <section class="store-section">
+    <div class="section-header">
+      <h2>Visit Our Stores</h2>
+      <p>Discover our exquisite collection at these premium locations</p>
+    </div>
+
+    <div class="stores-grid" id="storesContainer"></div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- About Us Section -->
+      <div class="footer-column">
+        <h3 class="footer-heading">ABOUT US</h3>
+        <ul class="footer-links">
+          <li><a href="#">Who we are?</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Design Philosophy</a></li>
+        </ul>
+        <h3 class="footer-heading mt-4">CUSTOMER DELIGHT</h3>
+        <ul class="footer-links">
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">18004190096</a></li>
+          <li><a href="#">cs@bluestone.com</a></li>
+          <li class="footer-note">(9 am-10 pm, 7 days a week)</li>
+        </ul>
+      </div>
+
+      <!-- Policies Section -->
+      <div class="footer-column">
+        <h3 class="footer-heading">POLICIES</h3>
+        <ul class="footer-links">
+          <li><a href="#">30-Day Returns</a></li>
+          <li><a href="#">Lifetime Exchange & Buy back</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Fraud Warning Disclaimer</a></li>
+        </ul>
+        <h3 class="footer-heading mt-4">SHOP WITH CONFIDENCE</h3>
+        <ul class="footer-links">
+          <li><a href="#">Why Buy From Us?</a></li>
+          <li><a href="#">Our Certifications</a></li>
+          <li><a href="#">Press Room</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Corporate Gifting</a></li>
+        </ul>
+      </div>
+
+      <!-- Jewellery Guide Section -->
+      <div class="footer-column">
+        <h3 class="footer-heading">JEWELLERY GUIDE</h3>
+        <ul class="footer-links">
+          <li><a href="#">Buying and Price Guide</a></li>
+          <li><a href="#">Certification Guide</a></li>
+          <li><a href="#">Diamond and Solitaire Guide</a></li>
+          <li><a href="#">Gemstone Guide</a></li>
+          <li><a href="#">Gifting Guide</a></li>
+          <li><a href="#">Jewellery Care Guide</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div class="newsletter-section">
+      <div class="newsletter-container">
+        <div class="newsletter-input-wrapper">
+          <input type="email" placeholder="Enter email for our newsletter" class="newsletter-input">
+          <button class="subscribe-btn">SUBSCRIBE</button>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="social-section">
+          <span class="social-text">Follow us on</span>
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="ri-facebook-fill"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="ri-twitter-line"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="ri-youtube-fill"></i>
+            </a>
+            <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="ri-pinterest-fill"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <i class="ri-instagram-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Payment Icons -->
+        <div class="payment-icons">
+          <div class="payment-icon">💳</div>
+          <div class="payment-icon">VISA</div>
+          <div class="payment-icon">AMEX</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- scrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <!-- Swiper js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

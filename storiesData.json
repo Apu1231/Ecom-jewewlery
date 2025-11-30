@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Elegance Jewelers - Connaught Place",
+    "address": "24, Inner Circle, Connaught Place",
+    "city": "New Delhi, 110001",
+    "phone": "+91 11 4567 8901",
+    "hours": "Mon-Sat: 10:00 AM - 8:00 PM | Sun: 11:00 AM - 6:00 PM",
+    "lat": 28.6315,
+    "lng": 77.2167,
+    "image": "https://imgs.search.brave.com/GZEZ9nRNByL9Uo-Dh5UdrsQ_R_IAnQKzZupEM5hktvA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzMyLzg4Lzc3/LzM2MF9GXzYzMjg4/Nzc5OF9FVXZLY3VJ/Nm5PQkdGdDVRSlEz/RnRuVHRmNFphQmo1/VS5qcGc"
+  },
+  {
+    "name": "Royal Gems - South Extension",
+    "address": "B-24, South Extension Part 1",
+    "city": "New Delhi, 110049",
+    "phone": "+91 11 4567 8902",
+    "hours": "Mon-Sat: 10:30 AM - 8:30 PM | Sun: Closed",
+    "lat": 28.5677,
+    "lng": 77.217,
+    "image": "https://imgs.search.brave.com/X7S2frCzvInIqDALY9wvmvpjRh4lBgY7moxjQa1EH9U/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA2LzMyLzg4Lzc3/LzM2MF9GXzYzMjg4/Nzc3MF9aVXFFQlJN/RkkzTzVhMk9DamRZ/Q2dLdEZRTnlhUzBB/My5qcGc"
+  },
+  {
+    "name": "Diamond Palace - Karol Bagh",
+    "address": "Shop No. 45, Main Market, Karol Bagh",
+    "city": "New Delhi, 110005",
+    "phone": "+91 11 4567 8903",
+    "hours": "Mon-Sun: 10:00 AM - 9:00 PM",
+    "lat": 28.6519,
+    "lng": 77.19,
+    "image": "https://imgs.search.brave.com/LGtRYrd70klsI9k_FIeEdHXHN9K8A9DaXQCNV6fq7S4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzE1LzgwLzkxLzE2/LzM2MF9GXzE1ODA5/MTE2MjVfRjEzSGJR/VW1jZDZWWEM4QkF1/clpvRkMxQUhiS3pN/ZDUuanBn"
+  },
+  {
+    "name": "Golden Heritage - Chandni Chowk",
+    "address": "1856, Kinari Bazaar, Chandni Chowk",
+    "city": "Delhi, 110006",
+    "phone": "+91 11 4567 8904",
+    "hours": "Mon-Sat: 11:00 AM - 7:00 PM | Sun: Closed",
+    "lat": 28.6507,
+    "lng": 77.2334,
+    "image": "https://imgs.search.brave.com/vJIXeRzE9uZkVKkIT9ark_QF4XVYK9O9j5YaazKvPA8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzEwLzI5Lzk4LzM1/LzM2MF9GXzEwMjk5/ODM1NzhfaTM5cXo3/b2JwT2NnWEgxczJr/NTdVTENHRnNveHFJ/UWQuanBn"
+  },
+  {
+    "name": "Sparkle Jewelers - Saket",
+    "address": "Shop F-23, Select Citywalk Mall, Saket",
+    "city": "New Delhi, 110017",
+    "phone": "+91 11 4567 8905",
+    "hours": "Mon-Sun: 11:00 AM - 9:00 PM",
+    "lat": 28.5244,
+    "lng": 77.2066,
+    "image": "https://imgs.search.brave.com/jhBBtehPObSCXPwY9Hpg7XShVdRrkvb_PuJMpCkAafM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA3LzY1LzQ5LzQx/LzM2MF9GXzc2NTQ5/NDE1OV9iRnZmMTlN/enFzNkJxRVlxSTl0/bHdmcER6YjNZSm0w/OC5qcGc"
+  },
+  {
+    "name": "Precious Stones - Lajpat Nagar",
+    "address": "Central Market, Lajpat Nagar 2",
+    "city": "New Delhi, 110024",
+    "phone": "+91 11 4567 8906",
+    "hours": "Mon-Sat: 10:00 AM - 8:00 PM | Sun: 12:00 PM - 6:00 PM",
+    "lat": 28.5677,
+    "lng": 77.2431,
+    "image": "https://imgs.search.brave.com/jbG3PVlhFckSdXJ7MeoikOiqcZcOXSshSKbGbyPQfDA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzEwLzk1LzcwLzcz/LzM2MF9GXzEwOTU3/MDczMzRfbkFQeTcy/OUE0dEsxVHIwWEdR/akRXblQyMzRzblFL/VW0uanBn"
+  }
+]
